@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/MiniProject/MiniProject.iml" filepath="$PROJECT_DIR$/MiniProject/MiniProject.iml" />
       <module fileurl="file://$PROJECT_DIR$/github-intellij-stuff.iml" filepath="$PROJECT_DIR$/github-intellij-stuff.iml" />
     </modules>
   </component>
